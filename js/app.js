@@ -9,6 +9,7 @@
     proposals: { render: (c) => V.proposalsChain(c) },
     validators: { render: (c) => V.validatorsChain(c) },
     history: { render: (c) => V.historyChain(c) },
+    constitution: { render: null },
     myvotes: { render: null },
     alerts: { render: null }
   };
@@ -49,6 +50,8 @@
       sec.innerHTML = renderMyVotes();
     } else if (state.tab === "alerts") {
       sec.innerHTML = renderAlerts();
+    } else if (state.tab === "constitution") {
+      sec.innerHTML = root.TG_CONST.render(keys);
     }
     renderStatus();
     document.dispatchEvent(new CustomEvent("tg-tab"));
@@ -289,6 +292,7 @@
     const open = parseHash();
     await D.loadSnapshots();
     state.loaded = true;
+    if (root.TG_CONST) root.TG_CONST.onReady(() => render());
     render();
     if (open) openDrawer(open.chain, open.id, false);
     await D.refreshLive();

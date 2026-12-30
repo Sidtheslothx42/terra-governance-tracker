@@ -5,17 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Terra Governance Tracker · LUNA &amp; LUNC</title>
   <meta name="description" content="Visual governance tracker for Terra (LUNA, phoenix-1) and Terra Classic (LUNC, columbus-5): live proposals, tallies, validator votes, history and community pool." />
-  <meta name="theme-color" content="#0a0d14" />
-  <link rel="icon" href="assets/favicon.svg?v=5eebc3b885" type="image/svg+xml" />
-  <link rel="stylesheet" href="css/styles.css?v=5eebc3b885" />
-  <script src="js/embed.js?v=5eebc3b885"></script>
+  <meta name="theme-color" content="#050505" />
+  <link rel="icon" href="assets/favicon.svg?v=9819e65b85" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=9819e65b85" />
+  <link rel="stylesheet" href="css/deepstate.css?v=9819e65b85" />
+  <script src="js/embed.js?v=9819e65b85"></script>
 </head>
 <body>
   <header class="topbar" id="topbar">
     <div class="wrap topbar-inner">
       <a class="brand" href="#overview">
-        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#2a3142" stroke-width="2"/><path d="M20 2a18 18 0 0 1 0 36z" fill="#4f8cff"/><path d="M20 2a18 18 0 0 0 0 36z" fill="#f2c14e"/><circle cx="20" cy="20" r="7" fill="#0a0d14"/></svg>
-        <span class="brand-text"><b>Terra Governance</b><small>LUNA · LUNC tracker</small></span>
+        <img class="brand-oct" src="assets/octopus.svg" alt="" width="50" height="44" />
+        <span class="brand-text"><b>Terra Governance</b><small>DeepState · LUNA · LUNC</small></span>
       </a>
       <div class="chain-switch" id="chainSwitch" role="tablist" aria-label="Chain view">
         <button type="button" data-chain="both" role="tab">Both</button>
@@ -32,6 +36,7 @@
       <a href="#proposals" data-tab="proposals">Proposals</a>
       <a href="#validators" data-tab="validators">Validators</a>
       <a href="#history" data-tab="history">History</a>
+      <a href="#constitution" data-tab="constitution">Constitution</a>
       <a href="#myvotes" data-tab="myvotes">My votes</a>
       <a href="#alerts" data-tab="alerts">Alerts</a>
     </div>
@@ -43,6 +48,7 @@
     <section class="tab" id="tab-proposals" data-tab="proposals" hidden></section>
     <section class="tab" id="tab-validators" data-tab="validators" hidden></section>
     <section class="tab" id="tab-history" data-tab="history" hidden></section>
+    <section class="tab" id="tab-constitution" data-tab="constitution" hidden></section>
     <section class="tab" id="tab-myvotes" data-tab="myvotes" hidden></section>
     <section class="tab" id="tab-alerts" data-tab="alerts" hidden></section>
   </main>
@@ -64,16 +70,17 @@
     <div class="drawer-body" id="drawerBody"></div>
   </aside>
 
-  <script src="config.js?v=5eebc3b885"></script>
-  <script src="js/lcd.js?v=5eebc3b885"></script>
-  <script src="js/gov.js?v=5eebc3b885"></script>
-  <script src="js/bech32.js?v=5eebc3b885"></script>
-  <script src="js/format.js?v=5eebc3b885"></script>
-  <script src="js/charts.js?v=5eebc3b885"></script>
-  <script src="js/markdown.js?v=5eebc3b885"></script>
-  <script src="js/data.js?v=5eebc3b885"></script>
-  <script src="js/alerts.js?v=5eebc3b885"></script>
-  <script src="js/views.js?v=5eebc3b885"></script>
-  <script src="js/app.js?v=5eebc3b885"></script>
+  <script src="config.js?v=9819e65b85"></script>
+  <script src="js/lcd.js?v=9819e65b85"></script>
+  <script src="js/gov.js?v=9819e65b85"></script>
+  <script src="js/bech32.js?v=9819e65b85"></script>
+  <script src="js/format.js?v=9819e65b85"></script>
+  <script src="js/charts.js?v=9819e65b85"></script>
+  <script src="js/markdown.js?v=9819e65b85"></script>
+  <script src="js/data.js?v=9819e65b85"></script>
+  <script src="js/alerts.js?v=9819e65b85"></script>
+  <script src="js/constitution.js?v=9819e65b85"></script>
+  <script src="js/views.js?v=9819e65b85"></script>
+  <script src="js/app.js?v=9819e65b85"></script>
 </body>
 </html>

@@ -1,0 +1,1700 @@
+{
+ "chain": "luna",
+ "chainId": "phoenix-1",
+ "title": "LUNA Constitution",
+ "generatedAt": "2026-12-30T07:30:00Z",
+ "notice": "Unofficial constitution derived from the on-chain vote record, not an on-chain document.",
+ "coverage": {
+  "stored": 142,
+  "reachedVote": 142,
+  "reviewed": 142,
+  "passed": 82,
+  "rejected": 60,
+  "cited": 81,
+  "spamExcluded": 31,
+  "failedDeposit": 0,
+  "failedDepositIds": [],
+  "latestVoteEnd": "2026-12-29T11:26:22.177075501Z"
+ },
+ "spam": {
+  "ids": [
+   883,
+   1110,
+   1120,
+   1139,
+   1382,
+   1396,
+   1402,
+   1415,
+   1419,
+   1437,
+   1438,
+   1460,
+   1462,
+   1550,
+   1593,
+   1611,
+   1612,
+   1797,
+   1844,
+   2460,
+   3535,
+   4713,
+   4730,
+   4770,
+   4787,
+   4799,
+   4809,
+   4820,
+   4831,
+   4833,
+   4837
+  ],
+  "note": "Rejected proposals excluded as spam, scam or junk: airdrop, claim and phishing-link proposals, vetoed swap look-alikes, and one test proposal (#4770). Identified by title and summary."
+ },
+ "failedDepositNote": "Failed-deposit proposals never reached a vote and are not precedent.",
+ "strengthMethod": "1-5: consistent votes (1/2/3+ = 1/2/3), +1 if the average decisive margin is at least 2/3, +1 if known turnout averages at least 40%. Overruled rules lose 1; unsettled rules are capped at 2.",
+ "articles": [
+  {
+   "id": "pool",
+   "num": "I",
+   "title": "Community pool spending",
+   "match": {
+    "types": [
+     "Community spend"
+    ],
+    "keywords": [
+     "grant",
+     "community pool",
+     "community spend",
+     "funding",
+     "reimburs",
+     "audit",
+     "allocation",
+     "liquidity pool",
+     "milestone"
+    ]
+   },
+   "rules": [
+    {
+     "id": "luna-pool-1",
+     "text": "Security audits have been paid from the community pool, including reimbursement of an audit already completed.",
+     "citations": [
+      {
+       "id": 4592,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.787,
+        "no": 0.075,
+        "veto": 0,
+        "abstain": 0.138
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-02-06T23:27:59.399359519Z"
+      },
+      {
+       "id": 4715,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.76,
+        "no": 0.031,
+        "veto": 0,
+        "abstain": 0.21
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-04-16T22:46:09.199074884Z"
+      },
+      {
+       "id": 4725,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.876,
+        "no": 0.034,
+        "veto": 0,
+        "abstain": 0.09
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-05-31T18:46:33.835106180Z"
+      }
+     ],
+     "strength": {
+      "score": 4,
+      "votes": 3,
+      "avgMargin": 0.945,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "luna-pool-2",
+     "text": "A grant first rejected was later approved in a revised form that pays out by milestone through a community multisig.",
+     "citations": [
+      {
+       "id": 3460,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.411,
+        "no": 0.489,
+        "veto": 0.014,
+        "abstain": 0.086
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-12-07T16:40:17.561208497Z"
+      },
+      {
+       "id": 3796,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.63,
+        "no": 0.231,
+        "veto": 0,
+        "abstain": 0.139
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-01-20T09:01:21.129060153Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 2,
+      "avgMargin": 0.641,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "luna-pool-3",
+     "text": "An emergency allocation approved by a signalling vote was paid out by a later community spend, 50% upfront and the rest on the approved vesting schedule through the Emergency Council multisig.",
+     "citations": [
+      {
+       "id": 880,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.649,
+        "no": 0.113,
+        "veto": 0,
+        "abstain": 0.238
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-07-15T23:12:45.836268511Z"
+      },
+      {
+       "id": 887,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.94,
+        "no": 0.024,
+        "veto": 0,
+        "abstain": 0.036
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-07-24T14:59:57.388816107Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 2,
+      "avgMargin": 0.913,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "luna-pool-4",
+     "text": "Monthly funding approved for Confio was later suspended by a signalling vote, with the remaining funds to return to the community pool.",
+     "citations": [
+      {
+       "id": 4723,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.771,
+        "no": 0.124,
+        "veto": 0,
+        "abstain": 0.105
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-05-08T13:58:47.090517574Z"
+      },
+      {
+       "id": 4743,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.493,
+        "no": 0.101,
+        "veto": 0.013,
+        "abstain": 0.394
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-08-14T10:54:20.345186013Z"
+      }
+     ],
+     "status": {
+      "kind": "amended",
+      "by": [
+       4743
+      ],
+      "note": "#4723 monthly payments suspended by #4743"
+     },
+     "target": 4723,
+     "strength": {
+      "score": 3,
+      "votes": 2,
+      "avgMargin": 0.837,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "luna-pool-5",
+     "text": "The chain has refused community pool grants for games.",
+     "citations": [
+      {
+       "id": 3794,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.018,
+        "no": 0.717,
+        "veto": 0,
+        "abstain": 0.265
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-01-17T06:28:44.139361160Z"
+      },
+      {
+       "id": 3795,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.069,
+        "no": 0.811,
+        "veto": 0,
+        "abstain": 0.12
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-01-17T07:46:54.870447417Z"
+      },
+      {
+       "id": 4593,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.028,
+        "no": 0.691,
+        "veto": 0,
+        "abstain": 0.281
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-02-08T19:10:56.322310458Z"
+      },
+      {
+       "id": 4706,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.055,
+        "no": 0.884,
+        "veto": 0,
+        "abstain": 0.061
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-03-21T11:44:12.558188834Z"
+      }
+     ],
+     "strength": {
+      "score": 4,
+      "votes": 4,
+      "avgMargin": 0.95,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "luna-pool-6",
+     "text": "A liquidity spend submitted with a typo in the amount was rejected, and the corrected official submission passed the same day.",
+     "citations": [
+      {
+       "id": 4735,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.001,
+        "no": 0.944,
+        "veto": 0,
+        "abstain": 0.055
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-07-10T16:38:24.916585345Z"
+      },
+      {
+       "id": 4736,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.59,
+        "no": 0.108,
+        "veto": 0,
+        "abstain": 0.302
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-07-10T17:49:05.431971558Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 2,
+      "avgMargin": 0.922,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "gov",
+   "num": "II",
+   "title": "Governance parameters and spam",
+   "match": {
+    "types": [
+     "Params"
+    ],
+    "keywords": [
+     "deposit",
+     "quorum",
+     "spam",
+     "expedited",
+     "governance parameter",
+     "voting period"
+    ]
+   },
+   "rules": [
+    {
+     "id": "luna-gov-1",
+     "text": "Governance quorum was raised from 10% to 30%.",
+     "citations": [
+      {
+       "id": 3547,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.745,
+        "no": 0.104,
+        "veto": 0.129,
+        "abstain": 0.022
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-12-13T07:47:27.322745150Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 0.762,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "luna-gov-2",
+     "text": "The minimum proposal deposit was raised from 512 to 5,000 LUNA to deter spam.",
+     "citations": [
+      {
+       "id": 4838,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.951,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.049
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-06-10T05:38:28.302252818Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 1,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "luna-gov-3",
+     "text": "The expedited-vote deposit was raised to 50,000 LUNA while the regular deposit stayed at 5,000 LUNA.",
+     "citations": [
+      {
+       "id": 4861,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.828,
+        "no": 0.044,
+        "veto": 0.044,
+        "abstain": 0.084
+       },
+       "turnout": 0.657,
+       "short": null,
+       "voteEnd": "2026-12-04T13:49:12.701319278Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 1,
+      "avgMargin": 0.904,
+      "avgTurnout": 0.657,
+      "turnoutKnown": 1
+     }
+    },
+    {
+     "id": "luna-gov-4",
+     "text": "Raising deposits further, to 100,000 LUNA expedited and 50,000 LUNA regular, was rejected.",
+     "citations": [
+      {
+       "id": 4860,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.033,
+        "no": 0.728,
+        "veto": 0.201,
+        "abstain": 0.037
+       },
+       "turnout": 0.64,
+       "short": null,
+       "voteEnd": "2026-12-04T09:41:11.765927392Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 1,
+      "avgMargin": 0.966,
+      "avgTurnout": 0.64,
+      "turnoutKnown": 1
+     }
+    },
+    {
+     "id": "luna-gov-5",
+     "citesSpam": true,
+     "text": "Airdrop and claim-link proposals have been rejected with NoWithVeto.",
+     "citations": [
+      {
+       "id": 883,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.001,
+        "no": 0.112,
+        "veto": 0.867,
+        "abstain": 0.02
+       },
+       "turnout": null,
+       "short": "vetoed",
+       "voteEnd": "2022-07-19T13:27:13.152528780Z"
+      },
+      {
+       "id": 3535,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0,
+        "no": 0,
+        "veto": 1,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": "vetoed",
+       "voteEnd": "2022-12-12T21:29:50.678450880Z"
+      },
+      {
+       "id": 4730,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0,
+        "no": 0.074,
+        "veto": 0.926,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": "vetoed",
+       "voteEnd": "2023-07-05T12:27:32.615109073Z"
+      },
+      {
+       "id": 4837,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0,
+        "no": 0.009,
+        "veto": 0.991,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": "vetoed",
+       "voteEnd": "2025-05-26T18:15:52.572869440Z"
+      }
+     ],
+     "strength": {
+      "score": 4,
+      "votes": 4,
+      "avgMargin": 1,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "validators",
+   "num": "III",
+   "title": "Validators and staking",
+   "match": {
+    "types": [],
+    "keywords": [
+     "validator",
+     "commission",
+     "delegation",
+     "staking",
+     "maxvalidators",
+     "active set"
+    ]
+   },
+   "rules": [
+    {
+     "id": "luna-val-1",
+     "text": "Minimum-commission proposals of 10% and of 5% did not pass in July 2022.",
+     "citations": [
+      {
+       "id": 870,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.223,
+        "no": 0.325,
+        "veto": 0.139,
+        "abstain": 0.313
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-07-06T08:35:47.673153938Z"
+      },
+      {
+       "id": 874,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.256,
+        "no": 0.179,
+        "veto": 0.14,
+        "abstain": 0.425
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-07-07T18:48:27.554702077Z"
+      }
+     ],
+     "status": {
+      "kind": "overruled",
+      "by": [
+       4803
+      ],
+      "note": "A 5% global minimum commission later passed"
+     },
+     "strength": {
+      "score": 1,
+      "votes": 2,
+      "avgMargin": 0.615,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "luna-val-2",
+     "text": "A 5% global minimum commission for validators was adopted in 2024.",
+     "citations": [
+      {
+       "id": 4803,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.543,
+        "no": 0.223,
+        "veto": 0.004,
+        "abstain": 0.23
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-02-29T16:52:00.562031619Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 0.705,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "luna-val-3",
+     "text": "The active validator set was reduced from 130 to 100.",
+     "citations": [
+      {
+       "id": 4848,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.766,
+        "no": 0.002,
+        "veto": 0,
+        "abstain": 0.232
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-04-27T11:42:48.118610287Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 0.997,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "luna-val-4",
+     "text": "Delegating TFL stake in equal amounts across validators was rejected.",
+     "citations": [
+      {
+       "id": 4797,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.21,
+        "no": 0.506,
+        "veto": 0,
+        "abstain": 0.284
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-01-18T05:07:34.325629871Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 0.707,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "upgrades",
+   "num": "IV",
+   "title": "Software upgrades",
+   "match": {
+    "types": [
+     "Upgrade",
+     "Software upgrade"
+    ],
+    "keywords": [
+     "upgrade",
+     "software upgrade"
+    ]
+   },
+   "rules": [
+    {
+     "id": "luna-up-1",
+     "text": "Every software upgrade proposal in the stored record passed, each with at least 88% Yes.",
+     "citations": [
+      {
+       "id": 894,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.987,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.013
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-07-27T04:26:49.503742168Z"
+      },
+      {
+       "id": 3619,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.995,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.005
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-12-19T19:07:16.691854264Z"
+      },
+      {
+       "id": 4717,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-04-19T16:24:30.708889054Z"
+      },
+      {
+       "id": 4737,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.982,
+        "no": 0.018,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-07-17T08:11:29.247775204Z"
+      },
+      {
+       "id": 4785,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.977,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.023
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-10-16T12:50:28.633906260Z"
+      },
+      {
+       "id": 4792,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-11-10T11:49:19.962083250Z"
+      },
+      {
+       "id": 4798,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-01-18T13:05:18.663490370Z"
+      },
+      {
+       "id": 4805,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-03-14T07:38:12.855668704Z"
+      },
+      {
+       "id": 4807,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.99,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.01
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-04-29T06:36:00.817202246Z"
+      },
+      {
+       "id": 4818,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.987,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.013
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-08-29T16:24:12.973329014Z"
+      },
+      {
+       "id": 4824,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-12-31T14:59:22.325940862Z"
+      },
+      {
+       "id": 4828,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-02-02T13:10:40.402599888Z"
+      },
+      {
+       "id": 4834,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-03-03T02:31:33.266150965Z"
+      },
+      {
+       "id": 4835,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-03-28T02:19:57.287275404Z"
+      },
+      {
+       "id": 4842,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-07-05T06:27:59.748022411Z"
+      },
+      {
+       "id": 4845,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-12-04T07:54:15.535378337Z"
+      },
+      {
+       "id": 4846,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-03-12T07:38:37.657828815Z"
+      },
+      {
+       "id": 4849,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-07-24T01:53:22.131838538Z"
+      },
+      {
+       "id": 4851,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.977,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.023
+       },
+       "turnout": 0.766,
+       "short": null,
+       "voteEnd": "2026-09-18T09:24:32.866831656Z"
+      },
+      {
+       "id": 4852,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.94,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.06
+       },
+       "turnout": 0.674,
+       "short": null,
+       "voteEnd": "2026-10-06T03:11:31.778556032Z"
+      },
+      {
+       "id": 4864,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.997,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.003
+       },
+       "turnout": 0.531,
+       "short": null,
+       "voteEnd": "2026-12-09T00:20:45.605190974Z"
+      },
+      {
+       "id": 4872,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.881,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.119
+       },
+       "turnout": 0.532,
+       "short": null,
+       "voteEnd": "2026-12-29T11:26:22.177075501Z"
+      }
+     ],
+     "strength": {
+      "score": 5,
+      "votes": 22,
+      "avgMargin": 0.999,
+      "avgTurnout": 0.626,
+      "turnoutKnown": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "ibc",
+   "num": "V",
+   "title": "IBC client recovery",
+   "match": {
+    "types": [
+     "IBC client",
+     "IBC recovery"
+    ],
+    "keywords": [
+     "ibc",
+     "client recovery",
+     "recover ibc",
+     "expired ibc"
+    ]
+   },
+   "rules": [
+    {
+     "id": "luna-ibc-1",
+     "text": "Governance has recovered expired IBC clients, including for Kujira, Kopi and Demex (Carbon).",
+     "citations": [
+      {
+       "id": 4729,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.927,
+        "no": 0.018,
+        "veto": 0,
+        "abstain": 0.054
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-07-01T09:52:59.993982533Z"
+      },
+      {
+       "id": 4829,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.83,
+        "no": 0.018,
+        "veto": 0,
+        "abstain": 0.152
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-02-17T13:17:27.208766099Z"
+      },
+      {
+       "id": 4867,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.902,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.098
+       },
+       "turnout": 0.724,
+       "short": null,
+       "voteEnd": "2026-12-21T07:15:44.941596373Z"
+      }
+     ],
+     "strength": {
+      "score": 5,
+      "votes": 3,
+      "avgMargin": 0.987,
+      "avgTurnout": 0.724,
+      "turnoutKnown": 1
+     }
+    },
+    {
+     "id": "luna-ibc-2",
+     "text": "A signalling vote to upgrade Terra Classic to re-enable IBC passed on Terra.",
+     "citations": [
+      {
+       "id": 349,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.379,
+        "no": 0,
+        "veto": 0.001,
+        "abstain": 0.62
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-06-10T20:43:46.131383233Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 0.997,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "wasm",
+   "num": "VI",
+   "title": "CosmWasm code uploads",
+   "match": {
+    "types": [
+     "Upload whitelist",
+     "Code upload"
+    ],
+    "keywords": [
+     "cosmwasm",
+     "upload",
+     "storecode",
+     "whitelist"
+    ]
+   },
+   "rules": [
+    {
+     "id": "luna-wasm-1",
+     "text": "CosmWasm code uploads are restricted to governance and whitelisted addresses; adding or removing uploaders needs a governance vote.",
+     "citations": [
+      {
+       "id": 4854,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.85,
+        "no": 0.004,
+        "veto": 0,
+        "abstain": 0.147
+       },
+       "turnout": 0.728,
+       "short": null,
+       "voteEnd": "2026-11-10T04:08:25.865258849Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 1,
+      "avgMargin": 0.995,
+      "avgTurnout": 0.728,
+      "turnoutKnown": 1
+     }
+    },
+    {
+     "id": "luna-wasm-2",
+     "text": "Named developers have been added to the upload whitelist by separate governance votes.",
+     "citations": [
+      {
+       "id": 4859,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.945,
+        "no": 0.002,
+        "veto": 0.002,
+        "abstain": 0.051
+       },
+       "turnout": 0.527,
+       "short": null,
+       "voteEnd": "2026-11-26T19:39:47.510028746Z"
+      },
+      {
+       "id": 4868,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.679,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.321
+       },
+       "turnout": 0.597,
+       "short": null,
+       "voteEnd": "2026-12-24T01:24:23.263337005Z"
+      }
+     ],
+     "strength": {
+      "score": 4,
+      "votes": 2,
+      "avgMargin": 0.998,
+      "avgTurnout": 0.562,
+      "turnoutKnown": 2
+     }
+    },
+    {
+     "id": "luna-wasm-3",
+     "text": "A proposal bundling Dungeon DEX alliance whitelisting with CosmWasm upload permission did not pass; a later upload-only permission for Xanthar (Dungeon Games) passed.",
+     "citations": [
+      {
+       "id": 4865,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.005,
+        "no": 0.465,
+        "veto": 0,
+        "abstain": 0.53
+       },
+       "turnout": 0.653,
+       "short": null,
+       "voteEnd": "2026-12-17T21:12:52.311149490Z"
+      },
+      {
+       "id": 4868,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.679,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.321
+       },
+       "turnout": 0.597,
+       "short": null,
+       "voteEnd": "2026-12-24T01:24:23.263337005Z"
+      }
+     ],
+     "strength": {
+      "score": 4,
+      "votes": 2,
+      "avgMargin": 0.995,
+      "avgTurnout": 0.625,
+      "turnoutKnown": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "alliance",
+   "num": "VII",
+   "title": "Alliance and liquidity incentives",
+   "match": {
+    "types": [
+     "Alliance"
+    ],
+    "keywords": [
+     "alliance",
+     "tla",
+     "liquidity alliance",
+     "reward weight"
+    ]
+   },
+   "rules": [
+    {
+     "id": "luna-all-1",
+     "text": "Alliance adoption was approved by a signalling vote, followed by votes whitelisting Alliance assets.",
+     "citations": [
+      {
+       "id": 4726,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.911,
+        "no": 0.018,
+        "veto": 0,
+        "abstain": 0.071
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-06-08T11:44:04.301356501Z"
+      },
+      {
+       "id": 4745,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.848,
+        "no": 0.018,
+        "veto": 0,
+        "abstain": 0.134
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-08-18T12:36:16.915662447Z"
+      },
+      {
+       "id": 4746,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.867,
+        "no": 0.02,
+        "veto": 0,
+        "abstain": 0.112
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-08-18T12:27:39.338397547Z"
+      }
+     ],
+     "strength": {
+      "score": 4,
+      "votes": 3,
+      "avgMargin": 0.979,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "luna-all-2",
+     "text": "Whitelisting the LUNA-USDT liquidity pool and the ATOM-LUNA LP token as Alliance assets was rejected.",
+     "citations": [
+      {
+       "id": 4810,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0,
+        "no": 0.839,
+        "veto": 0,
+        "abstain": 0.161
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-05-11T08:49:47.084600086Z"
+      },
+      {
+       "id": 4811,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.033,
+        "no": 0.75,
+        "veto": 0,
+        "abstain": 0.217
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-05-11T11:10:20.104767987Z"
+      },
+      {
+       "id": 4812,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.119,
+        "no": 0.766,
+        "veto": 0,
+        "abstain": 0.115
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-06-05T09:22:36.640942385Z"
+      }
+     ],
+     "strength": {
+      "score": 4,
+      "votes": 3,
+      "avgMargin": 0.941,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "luna-all-3",
+     "text": "The Terra Liquidity Alliance was approved and launched.",
+     "citations": [
+      {
+       "id": 4813,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.782,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.218
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-06-07T16:21:35.788277180Z"
+      },
+      {
+       "id": 4817,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.821,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.179
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-08-27T06:02:52.053534550Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 2,
+      "avgMargin": 1,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "luna-all-4",
+     "text": "Suspending Terra Alliance rewards did not pass.",
+     "citations": [
+      {
+       "id": 4858,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.028,
+        "no": 0.313,
+        "veto": 0,
+        "abstain": 0.66
+       },
+       "turnout": 0.378,
+       "short": null,
+       "voteEnd": "2026-12-02T19:32:43.278248288Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 0.918,
+      "avgTurnout": 0.378,
+      "turnoutKnown": 1
+     }
+    },
+    {
+     "id": "luna-all-5",
+     "text": "TLA liquidity incentives were preserved while validator stake was removed and PD Treasury Alliance funding ended.",
+     "citations": [
+      {
+       "id": 4862,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.534,
+        "no": 0.102,
+        "veto": 0.101,
+        "abstain": 0.262
+       },
+       "turnout": 0.724,
+       "short": null,
+       "voteEnd": "2026-12-07T15:52:21.119907930Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 1,
+      "avgMargin": 0.725,
+      "avgTurnout": 0.724,
+      "turnoutKnown": 1
+     }
+    },
+    {
+     "id": "luna-all-6",
+     "text": "Changes to TLA pool treatment have been decided both ways: suspending single-asset WHALE LP incentives and removing the WBTC single-asset pool passed, while reinstating SWTH-rSWTH and a TLA pool recategorisation were rejected.",
+     "citations": [
+      {
+       "id": 4832,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.531,
+        "no": 0.042,
+        "veto": 0,
+        "abstain": 0.427
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-02-25T09:27:29.020718735Z"
+      },
+      {
+       "id": 4847,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.254,
+        "no": 0.161,
+        "veto": 0,
+        "abstain": 0.585
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-03-14T14:27:57.334336119Z"
+      },
+      {
+       "id": 4830,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.062,
+        "no": 0.424,
+        "veto": 0,
+        "abstain": 0.514
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-02-22T21:21:44.448194800Z"
+      },
+      {
+       "id": 4836,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.22,
+        "no": 0.353,
+        "veto": 0,
+        "abstain": 0.427
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-04-07T15:47:12.829812098Z"
+      }
+     ],
+     "status": {
+      "kind": "unsettled",
+      "note": "Pool-level TLA changes have passed and failed case by case"
+     },
+     "strength": {
+      "score": 2,
+      "votes": 4,
+      "avgMargin": 0.757,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "foundation",
+   "num": "VIII",
+   "title": "Phoenix Foundation and Directive",
+   "match": {
+    "types": [],
+    "keywords": [
+     "phoenix foundation",
+     "phoenix directive",
+     "stewardship",
+     "director",
+     "pd treasury",
+     "multisig"
+    ]
+   },
+   "rules": [
+    {
+     "id": "luna-fnd-1",
+     "text": "The Phoenix Directive was approved as a path forward, with a recovery proposal and a revenue-generating PoL deployment funded afterwards.",
+     "citations": [
+      {
+       "id": 4816,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.522,
+        "no": 0.172,
+        "veto": 0,
+        "abstain": 0.306
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-08-05T15:00:01.655050308Z"
+      },
+      {
+       "id": 4819,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.833,
+        "no": 0.014,
+        "veto": 0,
+        "abstain": 0.153
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-08-30T13:57:19.426377245Z"
+      },
+      {
+       "id": 4844,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.661,
+        "no": 0.078,
+        "veto": 0,
+        "abstain": 0.261
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-12-02T10:01:40.616155411Z"
+      }
+     ],
+     "strength": {
+      "score": 4,
+      "votes": 3,
+      "avgMargin": 0.877,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "luna-fnd-2",
+     "text": "Appointing an emergency supervisor for the Phoenix Foundation did not pass.",
+     "citations": [
+      {
+       "id": 4853,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.138,
+        "no": 0.278,
+        "veto": 0.141,
+        "abstain": 0.443
+       },
+       "turnout": 0.709,
+       "short": null,
+       "voteEnd": "2026-10-31T03:40:11.691077293Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 1,
+      "avgMargin": 0.752,
+      "avgTurnout": 0.709,
+      "turnoutKnown": 1
+     }
+    },
+    {
+     "id": "luna-fnd-3",
+     "text": "The community approved selecting a fifth Foundation director, removing 0xPhilipp, and independent Foundation accountability.",
+     "citations": [
+      {
+       "id": 4855,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.765,
+        "no": 0.08,
+        "veto": 0.049,
+        "abstain": 0.107
+       },
+       "turnout": 0.767,
+       "short": null,
+       "voteEnd": "2026-11-12T03:16:22.108530845Z"
+      },
+      {
+       "id": 4856,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.514,
+        "no": 0.069,
+        "veto": 0.152,
+        "abstain": 0.264
+       },
+       "turnout": 0.799,
+       "short": null,
+       "voteEnd": "2026-11-24T14:24:37.688877709Z"
+      },
+      {
+       "id": 4857,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.864,
+        "no": 0.032,
+        "veto": 0.033,
+        "abstain": 0.071
+       },
+       "turnout": 0.725,
+       "short": null,
+       "voteEnd": "2026-11-24T14:25:58.963411012Z"
+      }
+     ],
+     "strength": {
+      "score": 5,
+      "votes": 3,
+      "avgMargin": 0.828,
+      "avgTurnout": 0.764,
+      "turnoutKnown": 3
+     }
+    },
+    {
+     "id": "luna-fnd-4",
+     "text": "Upgrade authority over the TLA and Treasury contracts was transferred to PD Stewardship, and #4856 was implemented with governance controls over the PD multisig.",
+     "citations": [
+      {
+       "id": 4863,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.482,
+        "no": 0.027,
+        "veto": 0.18,
+        "abstain": 0.311
+       },
+       "turnout": 0.747,
+       "short": null,
+       "voteEnd": "2026-12-10T21:22:29.039170347Z"
+      },
+      {
+       "id": 4869,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.993,
+        "no": 0.002,
+        "veto": 0.004,
+        "abstain": 0.001
+       },
+       "turnout": 0.502,
+       "short": null,
+       "voteEnd": "2026-12-25T13:43:18.085287697Z"
+      }
+     ],
+     "strength": {
+      "score": 4,
+      "votes": 2,
+      "avgMargin": 0.847,
+      "avgTurnout": 0.625,
+      "turnoutKnown": 2
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2892 @@
+{
+ "chain": "lunc",
+ "chainId": "columbus-5",
+ "title": "LUNC Constitution",
+ "generatedAt": "2026-12-30T07:30:00Z",
+ "notice": "Unofficial constitution derived from the on-chain vote record, not an on-chain document.",
+ "coverage": {
+  "stored": 1840,
+  "reachedVote": 1838,
+  "reviewed": 1838,
+  "passed": 254,
+  "rejected": 1584,
+  "cited": 105,
+  "spamExcluded": 672,
+  "failedDeposit": 2,
+  "failedDepositIds": [
+   1188,
+   12136
+  ],
+  "latestVoteEnd": "2026-12-26T04:10:00.605910923Z"
+ },
+ "spam": {
+  "ids": [
+   95,
+   1361,
+   1370,
+   1376,
+   1447,
+   1448,
+   1461,
+   1462,
+   1491,
+   1492,
+   1494,
+   1495,
+   1496,
+   1498,
+   1499,
+   1560,
+   1561,
+   1562,
+   1564,
+   1565,
+   1567,
+   1568,
+   1569,
+   1572,
+   1573,
+   1576,
+   1582,
+   1584,
+   1589,
+   1591,
+   1592,
+   1593,
+   1598,
+   1600,
+   1653,
+   1730,
+   1731,
+   1735,
+   1742,
+   1751,
+   1752,
+   1754,
+   1759,
+   1765,
+   1774,
+   1775,
+   1776,
+   1777,
+   1778,
+   1785,
+   1801,
+   1802,
+   1803,
+   1809,
+   1810,
+   1818,
+   1826,
+   1852,
+   1853,
+   1863,
+   1870,
+   1873,
+   1874,
+   1875,
+   1881,
+   1897,
+   1898,
+   1900,
+   1901,
+   1902,
+   1903,
+   1904,
+   1905,
+   1906,
+   1907,
+   1930,
+   1944,
+   1966,
+   1968,
+   2005,
+   2030,
+   2033,
+   2037,
+   2047,
+   2051,
+   2054,
+   2061,
+   2065,
+   2431,
+   2457,
+   2880,
+   2881,
+   2908,
+   2912,
+   2953,
+   2973,
+   2974,
+   2981,
+   3000,
+   3007,
+   3101,
+   3105,
+   3204,
+   3571,
+   3572,
+   3596,
+   3602,
+   3605,
+   3606,
+   3607,
+   3608,
+   3609,
+   3610,
+   3611,
+   3612,
+   3613,
+   3614,
+   3615,
+   3616,
+   3617,
+   3618,
+   3619,
+   3620,
+   3621,
+   3622,
+   3623,
+   3624,
+   3625,
+   3626,
+   3627,
+   3628,
+   3629,
+   3630,
+   3631,
+   3632,
+   3633,
+   3634,
+   3635,
+   3636,
+   3637,
+   3638,
+   3639,
+   3640,
+   3641,
+   3642,
+   3643,
+   3644,
+   3645,
+   3646,
+   3647,
+   3648,
+   3649,
+   3650,
+   3651,
+   3652,
+   3653,
+   3654,
+   3655,
+   3656,
+   3657,
+   3658,
+   3659,
+   3660,
+   3661,
+   3662,
+   3663,
+   3664,
+   3665,
+   3666,
+   3667,
+   3668,
+   3669,
+   3670,
+   3671,
+   3672,
+   3673,
+   3674,
+   3675,
+   3676,
+   3677,
+   3678,
+   3679,
+   3680,
+   3681,
+   3682,
+   3683,
+   3684,
+   3685,
+   3686,
+   3687,
+   3688,
+   3689,
+   3690,
+   3691,
+   3692,
+   3693,
+   3694,
+   3695,
+   3696,
+   3697,
+   3698,
+   3699,
+   3700,
+   3701,
+   3702,
+   3703,
+   3704,
+   3705,
+   3706,
+   3707,
+   3708,
+   3709,
+   3710,
+   3711,
+   3712,
+   3713,
+   3714,
+   3715,
+   3716,
+   3717,
+   3718,
+   3719,
+   3720,
+   3721,
+   3722,
+   3723,
+   3724,
+   3725,
+   3726,
+   3727,
+   3728,
+   3729,
+   3730,
+   3731,
+   3732,
+   3733,
+   3734,
+   3735,
+   3736,
+   3737,
+   3738,
+   3739,
+   3740,
+   3741,
+   3742,
+   3743,
+   3744,
+   3745,
+   3746,
+   3747,
+   3748,
+   3749,
+   3750,
+   3751,
+   3752,
+   3753,
+   3754,
+   3755,
+   3756,
+   3757,
+   3758,
+   3759,
+   3760,
+   3761,
+   3762,
+   3763,
+   3764,
+   3765,
+   3766,
+   3767,
+   3768,
+   3769,
+   3770,
+   3771,
+   3772,
+   3773,
+   3774,
+   3775,
+   3776,
+   3777,
+   3778,
+   3779,
+   3780,
+   3781,
+   3782,
+   3783,
+   3784,
+   3785,
+   3786,
+   3787,
+   3788,
+   3789,
+   3790,
+   3791,
+   3792,
+   3793,
+   3794,
+   3795,
+   3796,
+   3797,
+   3798,
+   3799,
+   3800,
+   3801,
+   3802,
+   3803,
+   3804,
+   3805,
+   3806,
+   3807,
+   3808,
+   3809,
+   3810,
+   3811,
+   3812,
+   3813,
+   3814,
+   3815,
+   3816,
+   3817,
+   3818,
+   3819,
+   3820,
+   3821,
+   3822,
+   3823,
+   3824,
+   3825,
+   3826,
+   3827,
+   3828,
+   3829,
+   3830,
+   3831,
+   3832,
+   3833,
+   3834,
+   3835,
+   3836,
+   3837,
+   3838,
+   3839,
+   3840,
+   3841,
+   3842,
+   3843,
+   3844,
+   3845,
+   3846,
+   3847,
+   3848,
+   3849,
+   3850,
+   3851,
+   3852,
+   3853,
+   3854,
+   3855,
+   3856,
+   3857,
+   3858,
+   3859,
+   3860,
+   3861,
+   3862,
+   3863,
+   3864,
+   3865,
+   3866,
+   3867,
+   3868,
+   3869,
+   3870,
+   3871,
+   3872,
+   3873,
+   3874,
+   3875,
+   3876,
+   3877,
+   3878,
+   3879,
+   3880,
+   3881,
+   3882,
+   3883,
+   3884,
+   3885,
+   3886,
+   3887,
+   3888,
+   3889,
+   3890,
+   3891,
+   3892,
+   3893,
+   3894,
+   3895,
+   3896,
+   3897,
+   3898,
+   3899,
+   3900,
+   3901,
+   3902,
+   3903,
+   3904,
+   3905,
+   3906,
+   3907,
+   3908,
+   3909,
+   3910,
+   3911,
+   3912,
+   3913,
+   3914,
+   3915,
+   3916,
+   3917,
+   3918,
+   3919,
+   3920,
+   3921,
+   3922,
+   3923,
+   3924,
+   3925,
+   3926,
+   3927,
+   3928,
+   3929,
+   3930,
+   3931,
+   3932,
+   3933,
+   3934,
+   3935,
+   3936,
+   3937,
+   3938,
+   3939,
+   3940,
+   3941,
+   3942,
+   3943,
+   3944,
+   3945,
+   3946,
+   3947,
+   3948,
+   3949,
+   3950,
+   3951,
+   3952,
+   3953,
+   3954,
+   3955,
+   3956,
+   3957,
+   3958,
+   3959,
+   3960,
+   3961,
+   3962,
+   3963,
+   3964,
+   3965,
+   3966,
+   3967,
+   3968,
+   3969,
+   3970,
+   3971,
+   3972,
+   3973,
+   3974,
+   3975,
+   3976,
+   3977,
+   3978,
+   3979,
+   3980,
+   3981,
+   3982,
+   3983,
+   3984,
+   3985,
+   3986,
+   3987,
+   3988,
+   3989,
+   3990,
+   3991,
+   3992,
+   3993,
+   3994,
+   3995,
+   3996,
+   3997,
+   3998,
+   3999,
+   4000,
+   4001,
+   4002,
+   4003,
+   4004,
+   4005,
+   4006,
+   4007,
+   4008,
+   4009,
+   4010,
+   4011,
+   4012,
+   4013,
+   4014,
+   4015,
+   4016,
+   4017,
+   4018,
+   4019,
+   4020,
+   4021,
+   4022,
+   4023,
+   4024,
+   4025,
+   4026,
+   4027,
+   4028,
+   4029,
+   4030,
+   4031,
+   4032,
+   4033,
+   4034,
+   4035,
+   4036,
+   4037,
+   4038,
+   4039,
+   4040,
+   4041,
+   4042,
+   4043,
+   4044,
+   4045,
+   4046,
+   4047,
+   4048,
+   4049,
+   4050,
+   4051,
+   4052,
+   4053,
+   4054,
+   4055,
+   4056,
+   4057,
+   4061,
+   4062,
+   4063,
+   4064,
+   4065,
+   4106,
+   4122,
+   4126,
+   4128,
+   4131,
+   4148,
+   4446,
+   4460,
+   4474,
+   4557,
+   4675,
+   5071,
+   5152,
+   5290,
+   5971,
+   6088,
+   6089,
+   6094,
+   6186,
+   6239,
+   6268,
+   6269,
+   6279,
+   6284,
+   6292,
+   6293,
+   6294,
+   6335,
+   6346,
+   6361,
+   6974,
+   7376,
+   7468,
+   7677,
+   7784,
+   7999,
+   9558,
+   10033,
+   10361,
+   10876,
+   10883,
+   10887,
+   10897,
+   10917,
+   10942,
+   10949,
+   10965,
+   10980,
+   10996,
+   11007,
+   11023,
+   11026,
+   11047,
+   11062,
+   11134,
+   11139,
+   11193,
+   11244,
+   11286,
+   11298,
+   11307,
+   11318,
+   11336,
+   11379,
+   11399,
+   11400,
+   11402,
+   11406,
+   11407,
+   11412,
+   11414,
+   11416,
+   11422,
+   11438,
+   11441,
+   11460,
+   11464,
+   11465,
+   11469,
+   11483,
+   11524,
+   11555,
+   11580,
+   11590,
+   11595,
+   11606,
+   11618,
+   11626,
+   11627,
+   11638,
+   11641,
+   11649,
+   11665,
+   11677,
+   11678,
+   11699,
+   11706,
+   11722,
+   11727,
+   11768,
+   11772,
+   11778,
+   11782,
+   11789,
+   11791,
+   11850,
+   11899
+  ],
+  "note": "Rejected proposals excluded as spam, scam or junk: airdrop and claim-link proposals, repeated LilDurk.com and fake Do Kwon posts, and phishing look-alike sites. Identified by title and summary; genuine compensation or feature requests caught by the same words were kept."
+ },
+ "failedDepositNote": "Failed-deposit proposals never reached a vote and are not precedent.",
+ "strengthMethod": "1-5: consistent votes (1/2/3+ = 1/2/3), +1 if the average decisive margin is at least 2/3, +1 if known turnout averages at least 40%. Overruled rules lose 1; unsettled rules are capped at 2.",
+ "articles": [
+  {
+   "id": "tax",
+   "num": "I",
+   "title": "Burn tax and tax split",
+   "match": {
+    "types": [],
+    "keywords": [
+     "tax",
+     "burn tax",
+     "tax rate",
+     "tax split",
+     "antehandler",
+     "on-chain tax"
+    ]
+   },
+   "rules": [
+    {
+     "id": "lunc-tax-1",
+     "text": "A 1.2% tax and burn was approved, its code distribution approved, and the 1.2% tax then switched on by parameter change.",
+     "citations": [
+      {
+       "id": 3568,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.833,
+        "no": 0,
+        "veto": 0.004,
+        "abstain": 0.163
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-06-10T12:36:01.970145560Z"
+      },
+      {
+       "id": 4159,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.66,
+        "no": 0.062,
+        "veto": 0.004,
+        "abstain": 0.275
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-08-03T08:36:29.157361938Z"
+      },
+      {
+       "id": 4661,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.999,
+        "no": 0.001,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-09-15T15:26:54.457168889Z"
+      }
+     ],
+     "status": {
+      "kind": "amended",
+      "by": [
+       5234
+      ],
+      "note": "Tax later lowered to 0.2%"
+     },
+     "strength": {
+      "score": 4,
+      "votes": 3,
+      "avgMargin": 0.968,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-tax-2",
+     "text": "The community signalled that exchanges should apply the 1.2% burn tax to off-chain spot and margin trading.",
+     "citations": [
+      {
+       "id": 4793,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.993,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.007
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-09-19T01:28:10.317647269Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 1,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-tax-3",
+     "text": "The tax was lowered to 0.2%, with 10% of tax revenue set aside for ecosystem infrastructure and contributors.",
+     "citations": [
+      {
+       "id": 5234,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.746,
+        "no": 0.025,
+        "veto": 0.038,
+        "abstain": 0.19
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-10-17T17:21:42.397993002Z"
+      }
+     ],
+     "status": {
+      "kind": "amended",
+      "by": [
+       11515
+      ],
+      "note": "Burn tax later raised to 0.5%"
+     },
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 0.922,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-tax-4",
+     "text": "The burn tax was raised to 0.5%, and the tax split was moved to the distribution module and changed from 90/10 to 80/20.",
+     "citations": [
+      {
+       "id": 11515,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.596,
+        "no": 0.112,
+        "veto": 0.073,
+        "abstain": 0.219
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-05-17T09:03:05.953057075Z"
+      },
+      {
+       "id": 11513,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.861,
+        "no": 0.08,
+        "veto": 0.054,
+        "abstain": 0.005
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-05-17T08:59:30.836754745Z"
+      },
+      {
+       "id": 11514,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.869,
+        "no": 0.066,
+        "veto": 0.056,
+        "abstain": 0.009
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-05-17T09:01:45.530641974Z"
+      }
+     ],
+     "strength": {
+      "score": 4,
+      "votes": 3,
+      "avgMargin": 0.835,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-tax-5",
+     "text": "Proposals to set the burn tax to 0% were rejected.",
+     "citations": [
+      {
+       "id": 11773,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.002,
+        "no": 0.882,
+        "veto": 0.116,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-09-14T14:42:40.250090678Z"
+      },
+      {
+       "id": 11856,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.003,
+        "no": 0.885,
+        "veto": 0.111,
+        "abstain": 0.001
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-11-02T18:38:29.339800181Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 2,
+      "avgMargin": 0.997,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-tax-6",
+     "text": "Raising the on-chain tax to 1.5% was rejected in December 2023 and December 2024, then passed in August 2026.",
+     "citations": [
+      {
+       "id": 11933,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.247,
+        "no": 0.25,
+        "veto": 0.093,
+        "abstain": 0.41
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-12-24T23:01:18.806823002Z"
+      },
+      {
+       "id": 12149,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.268,
+        "no": 0.455,
+        "veto": 0.277,
+        "abstain": 0.001
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-12-25T07:33:53.262929711Z"
+      },
+      {
+       "id": 12223,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.324,
+        "no": 0.126,
+        "veto": 0.165,
+        "abstain": 0.384
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-08-02T11:10:41.995980793Z"
+      }
+     ],
+     "status": {
+      "kind": "unsettled",
+      "note": "Earlier rejections reversed by #12223, which passed with 32% Yes and 38% Abstain"
+     },
+     "strength": {
+      "score": 2,
+      "votes": 3,
+      "avgMargin": 0.613,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-tax-7",
+     "text": "IBC denoms were whitelisted from the tax, and internal movements between Binance-owned wallets were exempted.",
+     "citations": [
+      {
+       "id": 11267,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.996,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.003
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-01-12T14:35:47.644370265Z"
+      },
+      {
+       "id": 11358,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.95,
+        "no": 0.007,
+        "veto": 0,
+        "abstain": 0.043
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-02-21T17:02:17.083090853Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 2,
+      "avgMargin": 0.996,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "mint",
+   "num": "II",
+   "title": "Minting and re-minting",
+   "match": {
+    "types": [],
+    "keywords": [
+     "mint",
+     "remint",
+     "re-mint",
+     "seigniorage",
+     "rewardpolicy",
+     "tobin"
+    ]
+   },
+   "rules": [
+    {
+     "id": "lunc-mint-1",
+     "text": "Raising the seigniorage reward policy so half of burns were re-minted to the community pool passed narrowly, and was repealed three weeks later.",
+     "citations": [
+      {
+       "id": 10983,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.481,
+        "no": 0.42,
+        "veto": 0.01,
+        "abstain": 0.089
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-12-07T17:05:24.642436795Z"
+      },
+      {
+       "id": 11111,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.834,
+        "no": 0.014,
+        "veto": 0.113,
+        "abstain": 0.039
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-12-27T15:34:45.011399046Z"
+      }
+     ],
+     "status": {
+      "kind": "overruled",
+      "by": [
+       11111
+      ],
+      "note": "#10983 repealed"
+     },
+     "target": 10983,
+     "strength": {
+      "score": 2,
+      "votes": 2,
+      "avgMargin": 0.698,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-mint-2",
+     "text": "LUNC re-minting from burns was stopped by setting the seigniorage reward policy to zero.",
+     "citations": [
+      {
+       "id": 11242,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.96,
+        "no": 0.037,
+        "veto": 0.001,
+        "abstain": 0.003
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-01-11T15:57:09.294602502Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 0.962,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-mint-3",
+     "text": "Stopping USTC minting and re-minting did not pass, and a repost passed eight days later; it was then implemented by raising the Tobin tax on swaps to USTC to 100%.",
+     "citations": [
+      {
+       "id": 11776,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.421,
+        "no": 0.469,
+        "veto": 0.02,
+        "abstain": 0.09
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-09-13T18:40:20.872638250Z"
+      },
+      {
+       "id": 11784,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.553,
+        "no": 0.378,
+        "veto": 0,
+        "abstain": 0.069
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-09-21T11:34:21.659406416Z"
+      },
+      {
+       "id": 11868,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.99,
+        "no": 0.003,
+        "veto": 0,
+        "abstain": 0.008
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-11-10T22:27:49.851900864Z"
+      }
+     ],
+     "strength": {
+      "score": 4,
+      "votes": 3,
+      "avgMargin": 0.709,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "pool",
+   "num": "III",
+   "title": "Community pool and pay-per-job",
+   "match": {
+    "types": [
+     "Community spend"
+    ],
+    "keywords": [
+     "community pool",
+     "community spend",
+     "spend proposal",
+     "pay-per-job",
+     "pay per job",
+     "ppj",
+     "funding",
+     "grant",
+     "liquidity"
+    ]
+   },
+   "rules": [
+    {
+     "id": "lunc-pool-1",
+     "text": "Pay-per-job and a governance-ruled job list were adopted as the guideline for paid jobs.",
+     "citations": [
+      {
+       "id": 11889,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.915,
+        "no": 0.001,
+        "veto": 0,
+        "abstain": 0.084
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-12-07T08:05:16.987946205Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 0.999,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-pool-2",
+     "text": "Repealing pay-per-job was rejected.",
+     "citations": [
+      {
+       "id": 12013,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.213,
+        "no": 0.6,
+        "veto": 0.093,
+        "abstain": 0.093
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-02-04T20:48:37.101878533Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 0.765,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-pool-3",
+     "text": "A SolidProof security audit was approved as a pay-per-job, and a later spend paid its first 40%, with the remaining 60% left to its own spend proposal after delivery.",
+     "citations": [
+      {
+       "id": 12237,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.754,
+        "no": 0.037,
+        "veto": 0.186,
+        "abstain": 0.024
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-11-23T15:01:09.597678955Z"
+      },
+      {
+       "id": 12243,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.668,
+        "no": 0,
+        "veto": 0.181,
+        "abstain": 0.15
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-12-26T04:10:00.605910923Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 2,
+      "avgMargin": 0.779,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-pool-4",
+     "text": "Funding a SolidProof audit together with fixes by OrbitLabs was rejected with NoWithVeto.",
+     "citations": [
+      {
+       "id": 12228,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.369,
+        "no": 0.032,
+        "veto": 0.423,
+        "abstain": 0.176
+       },
+       "turnout": null,
+       "short": "vetoed",
+       "voteEnd": "2026-10-01T10:57:45.038215356Z"
+      }
+     ],
+     "strength": {
+      "score": 1,
+      "votes": 1,
+      "avgMargin": 0.552,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-pool-5",
+     "text": "Under the phased USDC liquidity plan, Terraswap and Garuda liquidity injections passed; the Terraport injection was rejected with NoWithVeto and a revisit with the same parameters later passed.",
+     "citations": [
+      {
+       "id": 12171,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.831,
+        "no": 0.013,
+        "veto": 0.061,
+        "abstain": 0.095
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-04-16T10:56:24.804527735Z"
+      },
+      {
+       "id": 12179,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.935,
+        "no": 0.001,
+        "veto": 0.01,
+        "abstain": 0.054
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-05-21T07:04:18.970761001Z"
+      },
+      {
+       "id": 12182,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.916,
+        "no": 0.026,
+        "veto": 0.004,
+        "abstain": 0.054
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-06-02T08:41:45.299782432Z"
+      },
+      {
+       "id": 12176,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.521,
+        "no": 0.077,
+        "veto": 0.377,
+        "abstain": 0.024
+       },
+       "turnout": null,
+       "short": "vetoed",
+       "voteEnd": "2025-05-09T16:02:48.563772574Z"
+      },
+      {
+       "id": 12180,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.51,
+        "no": 0.15,
+        "veto": 0.182,
+        "abstain": 0.158
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-05-21T11:30:42.178787037Z"
+      }
+     ],
+     "strength": {
+      "score": 4,
+      "votes": 5,
+      "avgMargin": 0.789,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "deposits",
+   "num": "IV",
+   "title": "Proposal deposits and spam",
+   "match": {
+    "types": [],
+    "keywords": [
+     "deposit",
+     "spam",
+     "scam",
+     "minimum initial deposit"
+    ]
+   },
+   "rules": [
+    {
+     "id": "lunc-dep-1",
+     "text": "The minimum proposal deposit was raised repeatedly to reduce spam: to 345,000 LUNC, then a signal for 500,000 to submit and 1,000,000 to start voting, then 5,000,000 LUNC.",
+     "citations": [
+      {
+       "id": 2996,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-06-08T14:35:35.106062682Z"
+      },
+      {
+       "id": 6082,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.998,
+        "no": 0.001,
+        "veto": 0.001,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-10-26T03:39:58.166655797Z"
+      },
+      {
+       "id": 11780,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.932,
+        "no": 0.063,
+        "veto": 0.004,
+        "abstain": 0.001
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-09-15T22:38:54.528819363Z"
+      }
+     ],
+     "strength": {
+      "score": 4,
+      "votes": 3,
+      "avgMargin": 0.977,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-dep-2",
+     "text": "A minimum initial deposit of 1,000,000 LUNC was set for submitting a proposal into the deposit period.",
+     "citations": [
+      {
+       "id": 12071,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.918,
+        "no": 0.069,
+        "veto": 0.003,
+        "abstain": 0.009
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-02-25T09:42:48.252551705Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 0.927,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-dep-3",
+     "text": "The community voted to stop scam proposals by removing external links from proposal text, except the Agora forum.",
+     "citations": [
+      {
+       "id": 7101,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-11-01T08:59:09.886681790Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 1,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "wasm",
+   "num": "V",
+   "title": "CosmWasm code uploads",
+   "match": {
+    "types": [
+     "Upload whitelist",
+     "Code upload"
+    ],
+    "keywords": [
+     "cosmwasm",
+     "upload",
+     "storecode",
+     "code_upload",
+     "whitelist"
+    ]
+   },
+   "rules": [
+    {
+     "id": "lunc-wasm-1",
+     "text": "CosmWasm code upload was restricted to governance as precautionary security hardening.",
+     "citations": [
+      {
+       "id": 12234,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.9,
+        "no": 0,
+        "veto": 0.072,
+        "abstain": 0.028
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-10-26T22:52:53.491463189Z"
+      }
+     ],
+     "status": {
+      "kind": "overruled",
+      "by": [
+       12242
+      ],
+      "note": "Upload reopened to everybody"
+     },
+     "strength": {
+      "score": 1,
+      "votes": 1,
+      "avgMargin": 0.926,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-wasm-2",
+     "text": "Juris Protocol and LuncSwap.fun were allowed to upload code while uploads were restricted.",
+     "citations": [
+      {
+       "id": 12236,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.368,
+        "no": 0.02,
+        "veto": 0.324,
+        "abstain": 0.289
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-11-10T08:28:04.972622404Z"
+      }
+     ],
+     "strength": {
+      "score": 1,
+      "votes": 1,
+      "avgMargin": 0.517,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-wasm-3",
+     "text": "Adding Founder NFT000 to the upload whitelist was rejected.",
+     "citations": [
+      {
+       "id": 12238,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.05,
+        "no": 0.739,
+        "veto": 0.127,
+        "abstain": 0.085
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-11-24T19:17:08.797567883Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 0.945,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-wasm-4",
+     "text": "A governance-authorized code upload for RD Station did not pass, with 86% Yes, for lack of votes.",
+     "citations": [
+      {
+       "id": 12241,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.86,
+        "no": 0,
+        "veto": 0.009,
+        "abstain": 0.13
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-12-08T17:40:57.337765985Z"
+      }
+     ],
+     "strength": {
+      "score": 1,
+      "votes": 1,
+      "avgMargin": 0.01,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-wasm-5",
+     "text": "Code upload was reopened to everybody after the vulnerability behind the restriction was fixed.",
+     "citations": [
+      {
+       "id": 12242,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.65,
+        "no": 0.267,
+        "veto": 0.069,
+        "abstain": 0.014
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-12-14T23:05:47.002461165Z"
+      }
+     ],
+     "strength": {
+      "score": 1,
+      "votes": 1,
+      "avgMargin": 0.659,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "commission",
+   "num": "VI",
+   "title": "Validator commission",
+   "match": {
+    "types": [],
+    "keywords": [
+     "commission",
+     "dyncomm",
+     "minimum commission"
+    ]
+   },
+   "rules": [
+    {
+     "id": "lunc-com-1",
+     "text": "The validator minimum commission was raised from 0% to 5%.",
+     "citations": [
+      {
+       "id": 11322,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.491,
+        "no": 0.237,
+        "veto": 0.097,
+        "abstain": 0.176
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-02-11T22:53:31.138964381Z"
+      }
+     ],
+     "status": {
+      "kind": "amended",
+      "by": [
+       12097
+      ],
+      "note": "Later set to 2.5% after 5% reinstatement was rejected"
+     },
+     "strength": {
+      "score": 1,
+      "votes": 1,
+      "avgMargin": 0.595,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-com-2",
+     "text": "A dynamic minimum commission based on voting power was approved.",
+     "citations": [
+      {
+       "id": 11738,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.835,
+        "no": 0.095,
+        "veto": 0,
+        "abstain": 0.07
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-09-04T22:14:27.623810231Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 0.898,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-com-3",
+     "text": "Manually jailing validators below 5% commission was rejected, and reinstating the 5% minimum was rejected.",
+     "citations": [
+      {
+       "id": 11853,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.37,
+        "no": 0.513,
+        "veto": 0.006,
+        "abstain": 0.111
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-11-02T15:09:43.647975620Z"
+      },
+      {
+       "id": 12089,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.313,
+        "no": 0.508,
+        "veto": 0.005,
+        "abstain": 0.174
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-03-13T18:37:39.842162311Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 2,
+      "avgMargin": 0.602,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-com-4",
+     "text": "A 2.5% minimum commission was adopted.",
+     "citations": [
+      {
+       "id": 12097,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.351,
+        "no": 0.324,
+        "veto": 0.004,
+        "abstain": 0.321
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-04-25T10:32:47.606875742Z"
+      }
+     ],
+     "strength": {
+      "score": 1,
+      "votes": 1,
+      "avgMargin": 0.517,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "valset",
+   "num": "VII",
+   "title": "Validator set",
+   "match": {
+    "types": [],
+    "keywords": [
+     "validator set",
+     "maximum validators",
+     "active set",
+     "validator list",
+     "performance standards",
+     "voting power"
+    ]
+   },
+   "rules": [
+    {
+     "id": "lunc-set-1",
+     "text": "The validator set was decreased to 100.",
+     "citations": [
+      {
+       "id": 11888,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.304,
+        "no": 0.226,
+        "veto": 0.003,
+        "abstain": 0.467
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-12-06T09:41:27.904314613Z"
+      }
+     ],
+     "status": {
+      "kind": "amended",
+      "by": [
+       12133
+      ],
+      "note": "Maximum later raised to 110"
+     },
+     "strength": {
+      "score": 1,
+      "votes": 1,
+      "avgMargin": 0.57,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-set-2",
+     "text": "Restoring or increasing the validator set to 130 was rejected.",
+     "citations": [
+      {
+       "id": 11966,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.278,
+        "no": 0.504,
+        "veto": 0.011,
+        "abstain": 0.207
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-01-21T12:11:11.667434522Z"
+      },
+      {
+       "id": 12116,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.306,
+        "no": 0.462,
+        "veto": 0.006,
+        "abstain": 0.226
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-06-24T07:12:37.183917064Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 2,
+      "avgMargin": 0.627,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-set-3",
+     "text": "The maximum number of validators was increased to 110, confirmed by a correction proposal.",
+     "citations": [
+      {
+       "id": 12125,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.683,
+        "no": 0.268,
+        "veto": 0.001,
+        "abstain": 0.048
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-09-10T17:06:19.544276264Z"
+      },
+      {
+       "id": 12133,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.659,
+        "no": 0.287,
+        "veto": 0,
+        "abstain": 0.053
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-09-20T06:50:53.017582814Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 2,
+      "avgMargin": 0.707,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-set-4",
+     "text": "Validator performance standards were raised.",
+     "citations": [
+      {
+       "id": 12191,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.672,
+        "no": 0.031,
+        "veto": 0.003,
+        "abstain": 0.294
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-08-30T17:45:21.089872461Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 0.952,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "ustc",
+   "num": "VIII",
+   "title": "USTC burns and recovered funds",
+   "match": {
+    "types": [
+     "Contract migrate"
+    ],
+    "keywords": [
+     "ustc",
+     "burn",
+     "ozone",
+     "anchor",
+     "mirror",
+     "lfg",
+     "tfl wallet",
+     "blacklist"
+    ]
+   },
+   "rules": [
+    {
+     "id": "lunc-ustc-1",
+     "text": "Unused community funds held for Ozone were to return to the community pool and be burned, and a direct burn of the 800 million USTC was approved.",
+     "citations": [
+      {
+       "id": 11658,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.703,
+        "no": 0.2,
+        "veto": 0.01,
+        "abstain": 0.086
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-08-06T18:56:16.908145991Z"
+      },
+      {
+       "id": 11660,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.825,
+        "no": 0.111,
+        "veto": 0.005,
+        "abstain": 0.059
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-08-07T10:15:19.935251025Z"
+      },
+      {
+       "id": 11710,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.857,
+        "no": 0.064,
+        "veto": 0.001,
+        "abstain": 0.079
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-08-21T23:24:00.883472790Z"
+      }
+     ],
+     "strength": {
+      "score": 4,
+      "votes": 3,
+      "avgMargin": 0.859,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-ustc-2",
+     "text": "The wallet holding the 800 million USTC was blacklisted.",
+     "citations": [
+      {
+       "id": 11832,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.541,
+        "no": 0.305,
+        "veto": 0.134,
+        "abstain": 0.02
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-10-12T05:10:15.519575905Z"
+      }
+     ],
+     "strength": {
+      "score": 1,
+      "votes": 1,
+      "avgMargin": 0.552,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-ustc-3",
+     "text": "Burns of USTC by contract migration passed for the 800M USTC wallet, Anchor and Mirror.",
+     "citations": [
+      {
+       "id": 12073,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.409,
+        "no": 0.073,
+        "veto": 0.078,
+        "abstain": 0.44
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-02-26T19:04:09.669004289Z"
+      },
+      {
+       "id": 12135,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.269,
+        "no": 0.099,
+        "veto": 0.166,
+        "abstain": 0.466
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-09-21T10:33:52.277901675Z"
+      },
+      {
+       "id": 12138,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.273,
+        "no": 0.117,
+        "veto": 0.148,
+        "abstain": 0.462
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-10-01T09:08:59.640513701Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 3,
+      "avgMargin": 0.581,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-ustc-4",
+     "text": "Signalling a burn of 1.86B USTC held in LFG did not pass, and a signal to burn the remaining TFL wallets was rejected.",
+     "citations": [
+      {
+       "id": 12156,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.233,
+        "no": 0.139,
+        "veto": 0.135,
+        "abstain": 0.493
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-02-20T05:30:09.177301502Z"
+      },
+      {
+       "id": 12202,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.036,
+        "no": 0.583,
+        "veto": 0.077,
+        "abstain": 0.303
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-11-21T18:58:54.016407699Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 2,
+      "avgMargin": 0.744,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "kyc",
+   "num": "IX",
+   "title": "Developer KYC and contribution rules",
+   "match": {
+    "types": [],
+    "keywords": [
+     "kyc",
+     "developer",
+     "contribution",
+     "l1 development",
+     "ruleset"
+    ]
+   },
+   "rules": [
+    {
+     "id": "lunc-kyc-1",
+     "text": "Compulsory third-party KYC for L1 developers was adopted, and Certik was added as a recognized KYC provider.",
+     "citations": [
+      {
+       "id": 12033,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.349,
+        "no": 0.169,
+        "veto": 0.179,
+        "abstain": 0.303
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-02-08T11:13:17.957899456Z"
+      },
+      {
+       "id": 12058,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.801,
+        "no": 0.001,
+        "veto": 0.082,
+        "abstain": 0.116
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-02-18T16:13:05.835720637Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 2,
+      "avgMargin": 0.703,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-kyc-2",
+     "text": "Two proposals to repeal or remove the KYC requirement were rejected.",
+     "citations": [
+      {
+       "id": 12091,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.179,
+        "no": 0.392,
+        "veto": 0.024,
+        "abstain": 0.405
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-03-28T17:15:56.892230470Z"
+      },
+      {
+       "id": 12119,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.318,
+        "no": 0.323,
+        "veto": 0.205,
+        "abstain": 0.154
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-08-15T06:48:00.978908047Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 2,
+      "avgMargin": 0.662,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-kyc-3",
+     "text": "An integrated ruleset for L1 development, addressing issues in the KYC proposal, was adopted and later updated.",
+     "citations": [
+      {
+       "id": 12129,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.652,
+        "no": 0.015,
+        "veto": 0.145,
+        "abstain": 0.188
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-09-16T06:21:56.183418440Z"
+      },
+      {
+       "id": 12205,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.673,
+        "no": 0.002,
+        "veto": 0.002,
+        "abstain": 0.323
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-11-24T15:54:44.545036197Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 2,
+      "avgMargin": 0.899,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "ibc",
+   "num": "X",
+   "title": "IBC client recovery",
+   "match": {
+    "types": [
+     "IBC client",
+     "IBC recovery"
+    ],
+    "keywords": [
+     "ibc",
+     "client",
+     "unfreeze",
+     "revive"
+    ]
+   },
+   "rules": [
+    {
+     "id": "lunc-ibc-1",
+     "text": "Governance has re-enabled or recovered IBC clients, including Cosmos Hub, Axelar, Osmosis, Juno, Crescent and Kujira.",
+     "citations": [
+      {
+       "id": 10880,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-11-09T16:47:26.578586077Z"
+      },
+      {
+       "id": 10945,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.991,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.009
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-12-03T15:33:33.745304297Z"
+      },
+      {
+       "id": 11018,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.989,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.011
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-12-12T21:00:34.350677557Z"
+      },
+      {
+       "id": 11186,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-01-04T12:44:41.802220844Z"
+      },
+      {
+       "id": 11056,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-12-19T04:46:25.328781327Z"
+      },
+      {
+       "id": 11563,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.996,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.004
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-06-13T23:47:27.959714953Z"
+      },
+      {
+       "id": 12099,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-04-26T12:31:40.305838362Z"
+      },
+      {
+       "id": 12104,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.873,
+        "no": 0,
+        "veto": 0.124,
+        "abstain": 0.003
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-05-25T12:06:07.686138744Z"
+      }
+     ],
+     "strength": {
+      "score": 4,
+      "votes": 8,
+      "avgMargin": 0.984,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-ibc-2",
+     "text": "A proposal to upgrade an expired IBC client was rejected in April 2023.",
+     "citations": [
+      {
+       "id": 11468,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.331,
+        "no": 0.635,
+        "veto": 0.034,
+        "abstain": 0.001
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-04-19T09:05:56.523816104Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 0.669,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "upgrades",
+   "num": "XI",
+   "title": "Software upgrades and code custody",
+   "match": {
+    "types": [
+     "Upgrade",
+     "Software upgrade"
+    ],
+    "keywords": [
+     "upgrade",
+     "sdk",
+     "repository",
+     "hyperlane"
+    ]
+   },
+   "rules": [
+    {
+     "id": "lunc-up-1",
+     "text": "The Terra Rebels repository was made the canonical repository for Terra Classic.",
+     "citations": [
+      {
+       "id": 4940,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.994,
+        "no": 0,
+        "veto": 0.001,
+        "abstain": 0.005
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2022-09-25T09:50:04.592872544Z"
+      }
+     ],
+     "strength": {
+      "score": 2,
+      "votes": 1,
+      "avgMargin": 0.999,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-up-2",
+     "text": "The software upgrade proposals listed here passed.",
+     "citations": [
+      {
+       "id": 11310,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-01-25T17:48:28.550738850Z"
+      },
+      {
+       "id": 11367,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.966,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.034
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-02-28T04:25:43.080225784Z"
+      },
+      {
+       "id": 11511,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.996,
+        "no": 0.003,
+        "veto": 0,
+        "abstain": 0.001
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-05-16T19:41:23.168949087Z"
+      },
+      {
+       "id": 11561,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.996,
+        "no": 0.004,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-06-13T10:06:04.619416532Z"
+      },
+      {
+       "id": 11766,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.999,
+        "no": 0.001,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-09-11T15:53:59.395302125Z"
+      },
+      {
+       "id": 11874,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.925,
+        "no": 0.003,
+        "veto": 0,
+        "abstain": 0.073
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-11-16T20:41:32.896357506Z"
+      },
+      {
+       "id": 11890,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2023-12-06T16:15:12.962477129Z"
+      },
+      {
+       "id": 12090,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.999,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-03-14T21:43:05.887016204Z"
+      },
+      {
+       "id": 12110,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-06-01T18:06:28.585648952Z"
+      },
+      {
+       "id": 12118,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-07-27T10:47:52.500364564Z"
+      },
+      {
+       "id": 12131,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-09-16T12:15:00.839871171Z"
+      },
+      {
+       "id": 12139,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-10-03T08:33:22.724633101Z"
+      },
+      {
+       "id": 12148,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2024-12-10T12:52:47.575793255Z"
+      },
+      {
+       "id": 12157,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-02-21T08:11:57.593403283Z"
+      },
+      {
+       "id": 12170,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-04-03T11:42:53.456032334Z"
+      },
+      {
+       "id": 12189,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.998,
+        "no": 0.001,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-08-03T04:50:39.310463303Z"
+      },
+      {
+       "id": 12196,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.998,
+        "no": 0.001,
+        "veto": 0,
+        "abstain": 0.001
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-10-11T07:02:40.946671416Z"
+      },
+      {
+       "id": 12208,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.945,
+        "no": 0.051,
+        "veto": 0.004,
+        "abstain": 0.001
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-12-15T21:18:21.738616313Z"
+      },
+      {
+       "id": 12218,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-04-15T07:07:26.563472552Z"
+      },
+      {
+       "id": 12221,
+       "outcome": "passed",
+       "pct": {
+        "yes": 1,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-05-05T08:36:39.857742514Z"
+      },
+      {
+       "id": 12227,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.993,
+        "no": 0,
+        "veto": 0,
+        "abstain": 0.007
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-09-22T10:30:51.507919450Z"
+      },
+      {
+       "id": 12233,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.917,
+        "no": 0,
+        "veto": 0.06,
+        "abstain": 0.022
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-10-19T12:29:14.351077300Z"
+      },
+      {
+       "id": 12239,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.908,
+        "no": 0.013,
+        "veto": 0.078,
+        "abstain": 0
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-11-26T14:07:00.047999202Z"
+      }
+     ],
+     "strength": {
+      "score": 4,
+      "votes": 23,
+      "avgMargin": 0.99,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-up-3",
+     "text": "SDK upgrade proposals submitted by Luncverse and by Antier Solutions were rejected.",
+     "citations": [
+      {
+       "id": 12186,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.145,
+        "no": 0.447,
+        "veto": 0.002,
+        "abstain": 0.405
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-07-31T02:29:51.148047361Z"
+      },
+      {
+       "id": 12162,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.151,
+        "no": 0.828,
+        "veto": 0,
+        "abstain": 0.021
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2025-03-07T16:01:30.671808290Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 2,
+      "avgMargin": 0.801,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    },
+    {
+     "id": "lunc-up-4",
+     "text": "Governance claimed ownership of Hyperlane infrastructure contracts and migrated them to fix a duplicate-signature bug; claiming the WBTC, WETH and PAXG warp routes did not pass, for lack of votes.",
+     "citations": [
+      {
+       "id": 12229,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.769,
+        "no": 0.17,
+        "veto": 0.001,
+        "abstain": 0.061
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-10-06T09:28:54.493804493Z"
+      },
+      {
+       "id": 12230,
+       "outcome": "passed",
+       "pct": {
+        "yes": 0.711,
+        "no": 0.166,
+        "veto": 0.071,
+        "abstain": 0.052
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-10-08T14:26:08.772669792Z"
+      },
+      {
+       "id": 12240,
+       "outcome": "rejected",
+       "pct": {
+        "yes": 0.56,
+        "no": 0.246,
+        "veto": 0.143,
+        "abstain": 0.051
+       },
+       "turnout": null,
+       "short": null,
+       "voteEnd": "2026-12-04T15:04:27.908500775Z"
+      }
+     ],
+     "strength": {
+      "score": 3,
+      "votes": 3,
+      "avgMargin": 0.659,
+      "avgTurnout": null,
+      "turnoutKnown": 0
+     }
+    }
+   ]
+  }
+ ]
+}

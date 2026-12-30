@@ -1,0 +1,730 @@
+{
+  "chain": "luna",
+  "chainId": "phoenix-1",
+  "title": "LUNA Constitution",
+  "generatedAt": "2026-12-30T07:30:00Z",
+  "spam": {
+    "ids": [
+      883,
+      1110,
+      1120,
+      1139,
+      1382,
+      1396,
+      1402,
+      1415,
+      1419,
+      1437,
+      1438,
+      1460,
+      1462,
+      1550,
+      1593,
+      1611,
+      1612,
+      1797,
+      1844,
+      2460,
+      3535,
+      4713,
+      4730,
+      4770,
+      4787,
+      4799,
+      4809,
+      4820,
+      4831,
+      4833,
+      4837
+    ],
+    "note": "Rejected proposals excluded as spam, scam or junk: airdrop, claim and phishing-link proposals, vetoed swap look-alikes, and one test proposal (#4770). Identified by title and summary."
+  },
+  "failedDepositNote": "Failed-deposit proposals never reached a vote and are not precedent.",
+  "articles": [
+    {
+      "id": "pool",
+      "num": "I",
+      "title": "Community pool spending",
+      "match": {
+        "types": [
+          "Community spend"
+        ],
+        "keywords": [
+          "grant",
+          "community pool",
+          "community spend",
+          "funding",
+          "reimburs",
+          "audit",
+          "allocation",
+          "liquidity pool",
+          "milestone"
+        ]
+      },
+      "rules": [
+        {
+          "id": "luna-pool-1",
+          "text": "Security audits have been paid from the community pool, including reimbursement of an audit already completed.",
+          "citations": [
+            [
+              4592,
+              "passed"
+            ],
+            [
+              4715,
+              "passed"
+            ],
+            [
+              4725,
+              "passed"
+            ]
+          ]
+        },
+        {
+          "id": "luna-pool-2",
+          "text": "A grant first rejected was later approved in a revised form that pays out by milestone through a community multisig.",
+          "citations": [
+            [
+              3460,
+              "rejected"
+            ],
+            [
+              3796,
+              "passed"
+            ]
+          ]
+        },
+        {
+          "id": "luna-pool-3",
+          "text": "An emergency allocation approved by a signalling vote was paid out by a later community spend, 50% upfront and the rest on the approved vesting schedule through the Emergency Council multisig.",
+          "citations": [
+            [
+              880,
+              "passed"
+            ],
+            [
+              887,
+              "passed"
+            ]
+          ]
+        },
+        {
+          "id": "luna-pool-4",
+          "text": "Monthly funding approved for Confio was later suspended by a signalling vote, with the remaining funds to return to the community pool.",
+          "citations": [
+            [
+              4723,
+              "passed"
+            ],
+            [
+              4743,
+              "passed"
+            ]
+          ],
+          "status": {
+            "kind": "amended",
+            "by": [
+              4743
+            ],
+            "note": "#4723 monthly payments suspended by #4743"
+          },
+          "target": 4723
+        },
+        {
+          "id": "luna-pool-5",
+          "text": "The chain has refused community pool grants for games.",
+          "citations": [
+            [
+              3794,
+              "rejected"
+            ],
+            [
+              3795,
+              "rejected"
+            ],
+            [
+              4593,
+              "rejected"
+            ],
+            [
+              4706,
+              "rejected"
+            ]
+          ]
+        },
+        {
+          "id": "luna-pool-6",
+          "text": "A liquidity spend submitted with a typo in the amount was rejected, and the corrected official submission passed the same day.",
+          "citations": [
+            [
+              4735,
+              "rejected"
+            ],
+            [
+              4736,
+              "passed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gov",
+      "num": "II",
+      "title": "Governance parameters and spam",
+      "match": {
+        "types": [
+          "Params"
+        ],
+        "keywords": [
+          "deposit",
+          "quorum",
+          "spam",
+          "expedited",
+          "governance parameter",
+          "voting period"
+        ]
+      },
+      "rules": [
+        {
+          "id": "luna-gov-1",
+          "text": "Governance quorum was raised from 10% to 30%.",
+          "citations": [
+            [
+              3547,
+              "passed"
+            ]
+          ]
+        },
+        {
+          "id": "luna-gov-2",
+          "text": "The minimum proposal deposit was raised from 512 to 5,000 LUNA to deter spam.",
+          "citations": [
+            [
+              4838,
+              "passed"
+            ]
+          ]
+        },
+        {
+          "id": "luna-gov-3",
+          "text": "The expedited-vote deposit was raised to 50,000 LUNA while the regular deposit stayed at 5,000 LUNA.",
+          "citations": [
+            [
+              4861,
+              "passed"
+            ]
+          ]
+        },
+        {
+          "id": "luna-gov-4",
+          "text": "Raising deposits further, to 100,000 LUNA expedited and 50,000 LUNA regular, was rejected.",
+          "citations": [
+            [
+              4860,
+              "rejected"
+            ]
+          ]
+        },
+        {
+          "id": "luna-gov-5", "citesSpam": true,
+          "text": "Airdrop and claim-link proposals have been rejected with NoWithVeto.",
+          "citations": [
+            [
+              883,
+              "rejected"
+            ],
+            [
+              3535,
+              "rejected"
+            ],
+            [
+              4730,
+              "rejected"
+            ],
+            [
+              4837,
+              "rejected"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "validators",
+      "num": "III",
+      "title": "Validators and staking",
+      "match": {
+        "types": [],
+        "keywords": [
+          "validator",
+          "commission",
+          "delegation",
+          "staking",
+          "maxvalidators",
+          "active set"
+        ]
+      },
+      "rules": [
+        {
+          "id": "luna-val-1",
+          "text": "Minimum-commission proposals of 10% and of 5% did not pass in July 2022.",
+          "citations": [
+            [
+              870,
+              "rejected"
+            ],
+            [
+              874,
+              "rejected"
+            ]
+          ],
+          "status": {
+            "kind": "overruled",
+            "by": [
+              4803
+            ],
+            "note": "A 5% global minimum commission later passed"
+          }
+        },
+        {
+          "id": "luna-val-2",
+          "text": "A 5% global minimum commission for validators was adopted in 2024.",
+          "citations": [
+            [
+              4803,
+              "passed"
+            ]
+          ]
+        },
+        {
+          "id": "luna-val-3",
+          "text": "The active validator set was reduced from 130 to 100.",
+          "citations": [
+            [
+              4848,
+              "passed"
+            ]
+          ]
+        },
+        {
+          "id": "luna-val-4",
+          "text": "Delegating TFL stake in equal amounts across validators was rejected.",
+          "citations": [
+            [
+              4797,
+              "rejected"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upgrades",
+      "num": "IV",
+      "title": "Software upgrades",
+      "match": {
+        "types": [
+          "Upgrade",
+          "Software upgrade"
+        ],
+        "keywords": [
+          "upgrade",
+          "software upgrade"
+        ]
+      },
+      "rules": [
+        {
+          "id": "luna-up-1",
+          "text": "Every software upgrade proposal in the stored record passed, each with at least 88% Yes.",
+          "citations": [
+            [
+              894,
+              "passed"
+            ],
+            [
+              3619,
+              "passed"
+            ],
+            [
+              4717,
+              "passed"
+            ],
+            [
+              4737,
+              "passed"
+            ],
+            [
+              4785,
+              "passed"
+            ],
+            [
+              4792,
+              "passed"
+            ],
+            [
+              4798,
+              "passed"
+            ],
+            [
+              4805,
+              "passed"
+            ],
+            [
+              4807,
+              "passed"
+            ],
+            [
+              4818,
+              "passed"
+            ],
+            [
+              4824,
+              "passed"
+            ],
+            [
+              4828,
+              "passed"
+            ],
+            [
+              4834,
+              "passed"
+            ],
+            [
+              4835,
+              "passed"
+            ],
+            [
+              4842,
+              "passed"
+            ],
+            [
+              4845,
+              "passed"
+            ],
+            [
+              4846,
+              "passed"
+            ],
+            [
+              4849,
+              "passed"
+            ],
+            [
+              4851,
+              "passed"
+            ],
+            [
+              4852,
+              "passed"
+            ],
+            [
+              4864,
+              "passed"
+            ],
+            [
+              4872,
+              "passed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ibc",
+      "num": "V",
+      "title": "IBC client recovery",
+      "match": {
+        "types": [
+          "IBC client",
+          "IBC recovery"
+        ],
+        "keywords": [
+          "ibc",
+          "client recovery",
+          "recover ibc",
+          "expired ibc"
+        ]
+      },
+      "rules": [
+        {
+          "id": "luna-ibc-1",
+          "text": "Governance has recovered expired IBC clients, including for Kujira, Kopi and Demex (Carbon).",
+          "citations": [
+            [
+              4729,
+              "passed"
+            ],
+            [
+              4829,
+              "passed"
+            ],
+            [
+              4867,
+              "passed"
+            ]
+          ]
+        },
+        {
+          "id": "luna-ibc-2",
+          "text": "A signalling vote to upgrade Terra Classic to re-enable IBC passed on Terra.",
+          "citations": [
+            [
+              349,
+              "passed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wasm",
+      "num": "VI",
+      "title": "CosmWasm code uploads",
+      "match": {
+        "types": [
+          "Upload whitelist",
+          "Code upload"
+        ],
+        "keywords": [
+          "cosmwasm",
+          "upload",
+          "storecode",
+          "whitelist"
+        ]
+      },
+      "rules": [
+        {
+          "id": "luna-wasm-1",
+          "text": "CosmWasm code uploads are restricted to governance and whitelisted addresses; adding or removing uploaders needs a governance vote.",
+          "citations": [
+            [
+              4854,
+              "passed"
+            ]
+          ]
+        },
+        {
+          "id": "luna-wasm-2",
+          "text": "Named developers have been added to the upload whitelist by separate governance votes.",
+          "citations": [
+            [
+              4859,
+              "passed"
+            ],
+            [
+              4868,
+              "passed"
+            ]
+          ]
+        },
+        {
+          "id": "luna-wasm-3",
+          "text": "A proposal bundling Dungeon DEX alliance whitelisting with CosmWasm upload permission did not pass; a later upload-only permission for Xanthar (Dungeon Games) passed.",
+          "citations": [
+            [
+              4865,
+              "rejected"
+            ],
+            [
+              4868,
+              "passed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alliance",
+      "num": "VII",
+      "title": "Alliance and liquidity incentives",
+      "match": {
+        "types": [
+          "Alliance"
+        ],
+        "keywords": [
+          "alliance",
+          "tla",
+          "liquidity alliance",
+          "reward weight"
+        ]
+      },
+      "rules": [
+        {
+          "id": "luna-all-1",
+          "text": "Alliance adoption was approved by a signalling vote, followed by votes whitelisting Alliance assets.",
+          "citations": [
+            [
+              4726,
+              "passed"
+            ],
+            [
+              4745,
+              "passed"
+            ],
+            [
+              4746,
+              "passed"
+            ]
+          ]
+        },
+        {
+          "id": "luna-all-2",
+          "text": "Whitelisting the LUNA-USDT liquidity pool and the ATOM-LUNA LP token as Alliance assets was rejected.",
+          "citations": [
+            [
+              4810,
+              "rejected"
+            ],
+            [
+              4811,
+              "rejected"
+            ],
+            [
+              4812,
+              "rejected"
+            ]
+          ]
+        },
+        {
+          "id": "luna-all-3",
+          "text": "The Terra Liquidity Alliance was approved and launched.",
+          "citations": [
+            [
+              4813,
+              "passed"
+            ],
+            [
+              4817,
+              "passed"
+            ]
+          ]
+        },
+        {
+          "id": "luna-all-4",
+          "text": "Suspending Terra Alliance rewards did not pass.",
+          "citations": [
+            [
+              4858,
+              "rejected"
+            ]
+          ]
+        },
+        {
+          "id": "luna-all-5",
+          "text": "TLA liquidity incentives were preserved while validator stake was removed and PD Treasury Alliance funding ended.",
+          "citations": [
+            [
+              4862,
+              "passed"
+            ]
+          ]
+        },
+        {
+          "id": "luna-all-6",
+          "text": "Changes to TLA pool treatment have been decided both ways: suspending single-asset WHALE LP incentives and removing the WBTC single-asset pool passed, while reinstating SWTH-rSWTH and a TLA pool recategorisation were rejected.",
+          "citations": [
+            [
+              4832,
+              "passed"
+            ],
+            [
+              4847,
+              "passed"
+            ],
+            [
+              4830,
+              "rejected"
+            ],
+            [
+              4836,
+              "rejected"
+            ]
+          ],
+          "status": {
+            "kind": "unsettled",
+            "note": "Pool-level TLA changes have passed and failed case by case"
+          }
+        }
+      ]
+    },
+    {
+      "id": "foundation",
+      "num": "VIII",
+      "title": "Phoenix Foundation and Directive",
+      "match": {
+        "types": [],
+        "keywords": [
+          "phoenix foundation",
+          "phoenix directive",
+          "stewardship",
+          "director",
+          "pd treasury",
+          "multisig"
+        ]
+      },
+      "rules": [
+        {
+          "id": "luna-fnd-1",
+          "text": "The Phoenix Directive was approved as a path forward, with a recovery proposal and a revenue-generating PoL deployment funded afterwards.",
+          "citations": [
+            [
+              4816,
+              "passed"
+            ],
+            [
+              4819,
+              "passed"
+            ],
+            [
+              4844,
+              "passed"
+            ]
+          ]
+        },
+        {
+          "id": "luna-fnd-2",
+          "text": "Appointing an emergency supervisor for the Phoenix Foundation did not pass.",
+          "citations": [
+            [
+              4853,
+              "rejected"
+            ]
+          ]
+        },
+        {
+          "id": "luna-fnd-3",
+          "text": "The community approved selecting a fifth Foundation director, removing 0xPhilipp, and independent Foundation accountability.",
+          "citations": [
+            [
+              4855,
+              "passed"
+            ],
+            [
+              4856,
+              "passed"
+            ],
+            [
+              4857,
+              "passed"
+            ]
+          ]
+        },
+        {
+          "id": "luna-fnd-4",
+          "text": "Upgrade authority over the TLA and Treasury contracts was transferred to PD Stewardship, and #4856 was implemented with governance controls over the PD multisig.",
+          "citations": [
+            [
+              4863,
+              "passed"
+            ],
+            [
+              4869,
+              "passed"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -76,6 +76,7 @@
       '<div class="pcard-top"><span class="pid">#' + p.id + '</span><span class="ptitle">' + esc(p.title) + "</span></div>" +
       '<div class="pmeta">' + (p.status === "voting" || p.status === "deposit" ? statusChip(p) : "") + typeChips(p) + right + "</div>" + body +
       '<div class="turnout-row"><span>' + (p.status === "voting" ? "Voting ends " : p.status === "deposit" ? "Deposit ends " : "Ended ") + F.utc(p.status === "deposit" ? p.depositEnd : p.voteEnd) + "</span></div>" +
+      ((p.status === "voting" || p.status === "deposit") && root.TG_CONST ? root.TG_CONST.precedentHtml(c.key, p) : "") +
       "</article>";
   }
 
@@ -386,5 +387,5 @@
   }
   function median(arr) { if (!arr.length) return null; const a = arr.slice().sort((x, y) => x - y); return a[Math.floor(a.length / 2)]; }
 
-  root.TG_VIEWS = { ui, overviewChain, proposalsChain, validatorsChain, historyChain, proposalCard, tallyBar, turnoutRow, outcomeOf, statusChip, typeChips, OUTCOME_LABEL, SIGNAL_LABEL, poolSymbol };
+  root.TG_VIEWS = { ui, overviewChain, proposalsChain, validatorsChain, historyChain, proposalCard, chainHead, tallyBar, turnoutRow, outcomeOf, statusChip, typeChips, OUTCOME_LABEL, SIGNAL_LABEL, poolSymbol };
 })(typeof globalThis !== "undefined" ? globalThis : this);
