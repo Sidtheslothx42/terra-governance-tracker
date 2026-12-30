@@ -1,0 +1,11 @@
+import { chromium } from "./tools/node_modules/playwright/index.mjs";
+const browser = await chromium.launch({ executablePath: "/usr/bin/google-chrome" });
+const p = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+p.on("console", (m) => console.log("console", m.type(), m.text().slice(0, 300)));
+p.on("pageerror", (e) => console.log("pageerror", e.message, (e.stack || "").split("\n").slice(0, 3).join(" | ")));
+p.on("response", (r) => { if (r.status() >= 400) console.log("resp", r.status(), r.url()); });
+await p.goto("http://127.0.0.1:8817/#overview", { waitUntil: "networkidle" });
+await p.waitForTimeout(6000);
+console.log(await p.evaluate(() => document.getElementById("topStatusText").textContent + " | " + document.getElementById("banner").textContent));
+console.log((await p.evaluate(() => document.getElementById("tab-overview").innerText)).slice(0, 1500));
+await browser.close();

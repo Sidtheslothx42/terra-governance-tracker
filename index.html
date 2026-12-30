@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Terra Governance Tracker · LUNA &amp; LUNC</title>
+  <meta name="description" content="Visual governance tracker for Terra (LUNA, phoenix-1) and Terra Classic (LUNC, columbus-5): live proposals, tallies, validator votes, history and community pool." />
+  <meta name="theme-color" content="#0a0d14" />
+  <link rel="icon" href="assets/favicon.svg?v=5eebc3b885" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css?v=5eebc3b885" />
+  <script src="js/embed.js?v=5eebc3b885"></script>
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#overview">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#2a3142" stroke-width="2"/><path d="M20 2a18 18 0 0 1 0 36z" fill="#4f8cff"/><path d="M20 2a18 18 0 0 0 0 36z" fill="#f2c14e"/><circle cx="20" cy="20" r="7" fill="#0a0d14"/></svg>
+        <span class="brand-text"><b>Terra Governance</b><small>LUNA · LUNC tracker</small></span>
+      </a>
+      <div class="chain-switch" id="chainSwitch" role="tablist" aria-label="Chain view">
+        <button type="button" data-chain="both" role="tab">Both</button>
+        <button type="button" data-chain="luna" role="tab"><i class="dot luna"></i>LUNA</button>
+        <button type="button" data-chain="lunc" role="tab"><i class="dot lunc"></i>LUNC</button>
+      </div>
+      <div class="top-status" id="topStatus"><span class="live-dot"></span><span id="topStatusText">Loading…</span></div>
+    </div>
+  </header>
+
+  <nav class="tabbar" id="tabbar" aria-label="Sections">
+    <div class="wrap tabbar-inner" id="tabbarInner">
+      <a href="#overview" data-tab="overview">Overview</a>
+      <a href="#proposals" data-tab="proposals">Proposals</a>
+      <a href="#validators" data-tab="validators">Validators</a>
+      <a href="#history" data-tab="history">History</a>
+      <a href="#myvotes" data-tab="myvotes">My votes</a>
+      <a href="#alerts" data-tab="alerts">Alerts</a>
+    </div>
+  </nav>
+
+  <main class="wrap" id="main">
+    <div id="banner" class="banner" hidden></div>
+    <section class="tab" id="tab-overview" data-tab="overview"></section>
+    <section class="tab" id="tab-proposals" data-tab="proposals" hidden></section>
+    <section class="tab" id="tab-validators" data-tab="validators" hidden></section>
+    <section class="tab" id="tab-history" data-tab="history" hidden></section>
+    <section class="tab" id="tab-myvotes" data-tab="myvotes" hidden></section>
+    <section class="tab" id="tab-alerts" data-tab="alerts" hidden></section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div id="footerSources"></div>
+      <div id="footerUpdated"></div>
+      <div class="muted">Read-only · times in UTC · not affiliated with any validator or the Terra teams</div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer-head">
+      <div id="drawerHead"></div>
+      <button type="button" class="icon-btn" id="drawerClose" aria-label="Close">×</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <script src="config.js?v=5eebc3b885"></script>
+  <script src="js/lcd.js?v=5eebc3b885"></script>
+  <script src="js/gov.js?v=5eebc3b885"></script>
+  <script src="js/bech32.js?v=5eebc3b885"></script>
+  <script src="js/format.js?v=5eebc3b885"></script>
+  <script src="js/charts.js?v=5eebc3b885"></script>
+  <script src="js/markdown.js?v=5eebc3b885"></script>
+  <script src="js/data.js?v=5eebc3b885"></script>
+  <script src="js/alerts.js?v=5eebc3b885"></script>
+  <script src="js/views.js?v=5eebc3b885"></script>
+  <script src="js/app.js?v=5eebc3b885"></script>
+</body>
+</html>
